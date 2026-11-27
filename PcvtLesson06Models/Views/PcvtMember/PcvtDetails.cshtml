@@ -1,0 +1,45 @@
+@model PcvtLesson06Models.Models.PcvtMember
+
+@{
+    ViewData["Title"] = "PcvtDetails";
+}
+
+<h1>PcvtDetails</h1>
+
+<div>
+    <h4>PcvtMember</h4>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.PcvtMemberUserName)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.PcvtMemberUserName)
+        </dd>
+    </dl>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.PcvtMemberPassword)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.PcvtMemberPassword)
+        </dd>
+    </dl>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.PcvtMemberEmail)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.PcvtMemberEmail)
+        </dd>
+    </dl>
+        <dt class = "col-sm-2">
+            @Html.DisplayNameFor(model => model.PcvtMemberFullName)
+        </dt>
+        <dd class = "col-sm-10">
+            @Html.DisplayFor(model => model.PcvtMemberFullName)
+        </dd>
+    </dl>
+</div>
+<div>
+    <a asp-action="PcvtEdit" asp-route-id="@Model?.PcvtMemberId">Edit</a> |
+    <a asp-action="PcvtIndex">Back to List</a>
+</div>

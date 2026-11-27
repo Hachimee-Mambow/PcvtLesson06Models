@@ -1,0 +1,53 @@
+@model IEnumerable<PcvtLesson06Models.Models.PcvtMember>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="PcvtCreate">Create New</a>
+</p>
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.PcvtMemberUserName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.PcvtMemberPassword)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.PcvtMemberEmail)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.PcvtMemberFullName)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model) {
+        <tr>
+            <td>
+                @Html.DisplayFor(model => item.PcvtMemberUserName)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.PcvtMemberPassword)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.PcvtMemberEmail)
+            </td>
+            <td>
+                @Html.DisplayFor(model => item.PcvtMemberFullName)
+            </td>
+            <td>
+                <a asp-action="PcvtEdit" asp-route-id="@item.PcvtMemberId">Edit</a> |
+                <a asp-action="PcvtDetails" asp-route-id="@item.PcvtMemberId">Details</a> |
+                <a asp-action="PcvtDelete" asp-route-id="@item.PcvtMemberId">Delete</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>

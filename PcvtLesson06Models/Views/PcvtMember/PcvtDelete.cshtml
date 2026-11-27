@@ -1,0 +1,50 @@
+@model PcvtLesson06Models.Models.PcvtMember
+
+@{
+    ViewData["Title"] = "PcvtDelete";
+}
+
+<h1>PcvtDelete</h1>
+
+<h3>Are you sure you want to delete this?</h3>
+<div>
+    <h4>PcvtLesson06Models.Models.PcvtMember</h4>
+    <hr />
+    <dl class="row">
+        <dt class = "col-sm-3">
+            @Html.DisplayNameFor(model => model.PcvtMemberUserName)
+        </dt>
+        <dd class = "col-sm-9">
+            @Html.DisplayFor(model => model.PcvtMemberUserName)
+        </dd>
+    </dl>
+    <dl class="row">
+        <dt class = "col-sm-3">
+            @Html.DisplayNameFor(model => model.PcvtMemberPassword)
+        </dt>
+        <dd class = "col-sm-9">
+            @Html.DisplayFor(model => model.PcvtMemberPassword)
+        </dd>
+    </dl>
+    <dl class="row">
+        <dt class = "col-sm-3">
+            @Html.DisplayNameFor(model => model.PcvtMemberEmail)
+        </dt>
+        <dd class = "col-sm-9">
+            @Html.DisplayFor(model => model.PcvtMemberEmail)
+        </dd>
+    </dl>
+    <dl class="row">
+        <dt class = "col-sm-3">
+            @Html.DisplayNameFor(model => model.PcvtMemberFullName)
+        </dt>
+        <dd class = "col-sm-9">
+            @Html.DisplayFor(model => model.PcvtMemberFullName)
+        </dd>
+    </dl>
+    <form asp-action="PcvtDelete">
+        <input type="hidden" asp-for="PcvtMemberId" />
+        <input type="submit" value="Delete" class="btn btn-danger" /> |
+        <a asp-action="PcvtIndex">Back to List</a>
+    </form>
+</div>

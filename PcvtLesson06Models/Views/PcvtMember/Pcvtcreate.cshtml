@@ -1,0 +1,48 @@
+@model PcvtLesson06Models.Models.PcvtMember
+
+@{
+    ViewData["Title"] = "PcvtCreate";
+}
+
+<h1>PcvtCreate</h1>
+
+<h4>PcvtMember</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="PcvtCreate">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group">
+                <label asp-for="PcvtMemberUserName" class="control-label"></label>
+                <input asp-for="PcvtMemberUserName" class="form-control" />
+                <span asp-validation-for="PcvtMemberUserName" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="PcvtMemberPassword" class="control-label"></label>
+                <input asp-for="PcvtMemberPassword" class="form-control" />
+                <span asp-validation-for="PcvtMemberPassword" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="PcvtMemberEmail" class="control-label"></label>
+                <input asp-for="PcvtMemberEmail" class="form-control" />
+                <span asp-validation-for="PcvtMemberEmail" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <label asp-for="PcvtMemberFullName" class="control-label"></label>
+                <input asp-for="PcvtMemberFullName" class="form-control" />
+                <span asp-validation-for="PcvtMemberFullName" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
